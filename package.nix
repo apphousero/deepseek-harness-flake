@@ -12,7 +12,7 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "deepseek-harness";
-  version = "0.4.0-rc.1";
+  version = "0.4.1-alpha.2";
 
   src = ./npm;
 
@@ -20,7 +20,7 @@ stdenv.mkDerivation (finalAttrs: {
     inherit (finalAttrs) pname version src;
     pnpm = pnpm_11;
     fetcherVersion = 4;
-    hash = "sha256-HUMWcjFu8r+bOwMxKKwRO4fQC/25+SuhXasXh6eip7w=";
+    hash = "sha256-x0LGtg647ssfSE6utO0NUZJA7w1wYI6rvgiBVFFdhEo=";
   };
 
   nativeBuildInputs = [
